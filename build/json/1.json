@@ -2,16 +2,16 @@
     "name": "HoneyJeans #1",
     "description": "HoneyJeans is a collection of randomly generated and stylistically curated NFTs based on NewJeans Official Character, \"Tokki\"",
     "image": "https://ika9810.github.io/Honey-Jeans/build/images/1.png",
-    "dna": "711b59194ce082291e648bc16dbd943dfcac1f12",
-    "date": 1795973348224,
+    "dna": "3422f4d26be7a9f8e025e831fc67439ff3d0bf82",
+    "date": 1796076170951,
     "attributes": [
         {
             "trait_type": "Background",
-            "value": "Suzume"
+            "value": "yamazaki"
         },
         {
             "trait_type": "Skin",
-            "value": "yellow"
+            "value": "Sneakers"
         },
         {
             "trait_type": "Shoes",
@@ -19,31 +19,31 @@
         },
         {
             "trait_type": "Hair",
-            "value": "TokyoTattoo"
+            "value": "hardHat"
         },
         {
             "trait_type": "Ears",
-            "value": "headphones"
+            "value": "none"
         },
         {
             "trait_type": "Eyes",
-            "value": "Sunglasses"
+            "value": "oshieyes"
         },
         {
             "trait_type": "Right",
-            "value": "ipad5"
+            "value": "ShiningTicket"
         },
         {
             "trait_type": "Left",
-            "value": "Burger"
+            "value": "ShiningNeko"
         },
         {
             "trait_type": "Mouth",
-            "value": "honey"
+            "value": "carrot"
         },
         {
             "trait_type": "TShirt",
-            "value": "NewMcDonalds"
+            "value": "musinsatech"
         },
         {
             "trait_type": "Watermark",
@@ -51,7 +51,7 @@
         },
         {
             "trait_type": "Acc",
-            "value": "Card"
+            "value": "basketball"
         }
     ]
 }

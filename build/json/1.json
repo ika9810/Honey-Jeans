@@ -2,20 +2,20 @@
     "name": "HoneyJeans #1",
     "description": "HoneyJeans is a collection of randomly generated and stylistically curated NFTs based on NewJeans Official Character, \"Tokki\"",
     "image": "https://ika9810.github.io/Honey-Jeans/build/images/1.png",
-    "dna": "80183ffffec0c2ad989a3177a92ead941e4c3327",
-    "date": 1797315204984,
+    "dna": "95eb29b2e065cc7aa812e7023f11dd354f886b5d",
+    "date": 1797394268620,
     "attributes": [
         {
             "trait_type": "Background",
-            "value": "india"
+            "value": "WeatheringWithYou"
         },
         {
             "trait_type": "Skin",
-            "value": "Sneakers"
+            "value": "yellow"
         },
         {
             "trait_type": "Shoes",
-            "value": "yamazakiShoes"
+            "value": "none"
         },
         {
             "trait_type": "Hair",
@@ -23,27 +23,27 @@
         },
         {
             "trait_type": "Ears",
-            "value": "airpodMax"
+            "value": "headphones"
         },
         {
             "trait_type": "Eyes",
-            "value": "goggles"
+            "value": "oshieyes"
         },
         {
             "trait_type": "Right",
-            "value": "ShiningNeko"
+            "value": "Hamburger"
         },
         {
             "trait_type": "Left",
-            "value": "Burger"
+            "value": "Moncler"
         },
         {
             "trait_type": "Mouth",
-            "value": "carrot"
+            "value": "none"
         },
         {
             "trait_type": "TShirt",
-            "value": "Metatory"
+            "value": "kitsune"
         },
         {
             "trait_type": "Watermark",
@@ -51,7 +51,7 @@
         },
         {
             "trait_type": "Acc",
-            "value": "basketball"
+            "value": "Macbook"
         }
     ]
 }

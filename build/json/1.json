@@ -2,12 +2,12 @@
     "name": "HoneyJeans #1",
     "description": "HoneyJeans is a collection of randomly generated and stylistically curated NFTs based on NewJeans Official Character, \"Tokki\"",
     "image": "https://ika9810.github.io/Honey-Jeans/build/images/1.png",
-    "dna": "c7e3ebf8a338d9afb19075869388157466492788",
-    "date": 1797878556920,
+    "dna": "b779d17930ff100eb1d395ddf0924e16240f1a41",
+    "date": 1797957183286,
     "attributes": [
         {
             "trait_type": "Background",
-            "value": "musinsa"
+            "value": "yamazaki"
         },
         {
             "trait_type": "Skin",
@@ -19,7 +19,7 @@
         },
         {
             "trait_type": "Hair",
-            "value": "ballCap"
+            "value": "hardHat"
         },
         {
             "trait_type": "Ears",
@@ -27,15 +27,15 @@
         },
         {
             "trait_type": "Eyes",
-            "value": "none"
+            "value": "Sunglasses"
         },
         {
             "trait_type": "Right",
-            "value": "Tory"
+            "value": "coffee"
         },
         {
             "trait_type": "Left",
-            "value": "watch"
+            "value": "rolex"
         },
         {
             "trait_type": "Mouth",
@@ -43,7 +43,7 @@
         },
         {
             "trait_type": "TShirt",
-            "value": "LegendsSpeeches"
+            "value": "kitsune"
         },
         {
             "trait_type": "Watermark",
@@ -51,7 +51,7 @@
         },
         {
             "trait_type": "Acc",
-            "value": "Macbook"
+            "value": "laptop"
         }
     ]
 }

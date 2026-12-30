@@ -2,16 +2,16 @@
     "name": "HoneyJeans #1",
     "description": "HoneyJeans is a collection of randomly generated and stylistically curated NFTs based on NewJeans Official Character, \"Tokki\"",
     "image": "https://ika9810.github.io/Honey-Jeans/build/images/1.png",
-    "dna": "c091b93c7d4700760dde4d5868b6448897f8d473",
-    "date": 1798563684421,
+    "dna": "8f3e1c9255c14f164c0ff38308a7416e6458f74a",
+    "date": 1798654442800,
     "attributes": [
         {
             "trait_type": "Background",
-            "value": "Korea"
+            "value": "QuizCastle"
         },
         {
             "trait_type": "Skin",
-            "value": "Sneakers"
+            "value": "Slippers"
         },
         {
             "trait_type": "Shoes",
@@ -19,31 +19,31 @@
         },
         {
             "trait_type": "Hair",
-            "value": "jokduri"
+            "value": "hair"
         },
         {
             "trait_type": "Ears",
-            "value": "headphones"
+            "value": "airpodMax"
         },
         {
             "trait_type": "Eyes",
-            "value": "glasses"
+            "value": "Sunglasses"
         },
         {
             "trait_type": "Right",
-            "value": "yamazakiHighball"
+            "value": "Tory"
         },
         {
             "trait_type": "Left",
-            "value": "ShiningNeko"
+            "value": "rolex"
         },
         {
             "trait_type": "Mouth",
-            "value": "cookie"
+            "value": "carrot"
         },
         {
             "trait_type": "TShirt",
-            "value": "Danhocats"
+            "value": "1000wondoghoney"
         },
         {
             "trait_type": "Watermark",
@@ -51,7 +51,7 @@
         },
         {
             "trait_type": "Acc",
-            "value": "Macbook"
+            "value": "TokyoGang"
         }
     ]
 }
